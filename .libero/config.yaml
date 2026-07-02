@@ -1,0 +1,5 @@
+benchmark_root: "E:\\\u79D1\u7814\\Flow_Reversal\\LIBERO\\libero\\libero"
+bddl_files: "E:\\\u79D1\u7814\\Flow_Reversal\\LIBERO\\libero\\libero\\bddl_files"
+init_states: "E:\\\u79D1\u7814\\Flow_Reversal\\LIBERO\\libero\\libero\\init_files"
+datasets: "E:\\\u79D1\u7814\\Flow_Reversal\\LIBERO\\datasets"
+assets: "E:\\\u79D1\u7814\\Flow_Reversal\\LIBERO\\libero\\libero\\assets"

@@ -1,0 +1,18 @@
+[
+  {
+    "steps": 2.0,
+    "mean_distance": 0.0063837855122983456,
+    "mean_log_density_ratio": -0.009743976406753063,
+    "mean_reference_log_density": -31.988567352294922,
+    "mean_reconstruction_log_density": -31.998310089111328,
+    "mean_noise_l2": 0.5597192049026489
+  },
+  {
+    "steps": 3.0,
+    "mean_distance": 0.004256284795701504,
+    "mean_log_density_ratio": -0.006565952207893133,
+    "mean_reference_log_density": -31.988567352294922,
+    "mean_reconstruction_log_density": -31.995128631591797,
+    "mean_noise_l2": 0.5596733689308167
+  }
+]

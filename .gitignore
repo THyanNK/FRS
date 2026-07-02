@@ -1,0 +1,7 @@
+.agents
+.env
+.vscode
+.codex
+.history
+paper/
+__pycache__/

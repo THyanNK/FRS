@@ -1,0 +1,55 @@
+paths:
+  # Resolved relative to this config file's workspace_root.
+  workspace_root: ".."
+  libero_root: "LIBERO"
+  libero_dataset_dir: "LIBERO/datasets"
+  pi0_checkpoint_path: "/inspire/hdd/project/robot-reasoning/songweixi-240108120099/_cache/openai/openpi-assets/checkpoints/pi0_base"
+  output_dir: "outputs/libero_frs"
+
+libero:
+  # LIBERO choices: libero_spatial, libero_object, libero_goal, libero_90, libero_10.
+  suite: "libero_90"
+  task_ids: [13]
+  episodes_per_task: 50
+  max_steps: 600
+  camera_height: 256
+  camera_width: 256
+  seed: 0
+  download_dataset_if_missing: false
+  download_source: "huggingface"
+
+frs:
+  num_flow_steps: 10
+  execute_horizon: 10
+  action_dim: 32
+  valid_action_dim: 7
+  chunk_horizon: 10
+  average_chunk_noise: true
+  replace_padding_noise: true
+  padding_value: 0.0
+  gripper_value: 0.0
+  more_scale: 1.0
+  less_scale: 0.5
+  # Maps VLM [x, y, z] direction to action dimensions.
+  cartesian_indices: [0, 1, 2]
+
+vlm:
+  # Options: external_api, local_qwen3_vl.
+  provider: "external_api"
+  max_new_tokens: 256
+  temperature: 0.0
+  external_api:
+    # OpenAI-compatible chat/completions endpoint.
+    # Examples:
+    #   https://api.openai.com/v1/chat/completions
+    #   http://127.0.0.1:8000/v1/chat/completions
+    api_url: "https://api.openai.com/v1/chat/completions"
+    api_key_env: "OPENAI_API_KEY"
+    model: "gpt-4o-mini"
+    timeout_s: 60
+    use_response_format: true
+  local_qwen3_vl:
+    # Fill with your local Qwen3-VL model path or HF model id.
+    model_path: "Qwen/Qwen3-VL"
+    device_map: "auto"
+    torch_dtype: "auto"

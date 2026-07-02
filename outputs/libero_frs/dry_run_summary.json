@@ -1,0 +1,10 @@
+{
+  "libero_root": "E:\\\u79d1\u7814\\Flow_Reversal\\LIBERO",
+  "dataset_dir": "E:\\\u79d1\u7814\\Flow_Reversal\\LIBERO\\datasets",
+  "pi0_checkpoint_path": "/inspire/hdd/project/robot-reasoning/songweixi-240108120099/_cache/openai/openpi-assets/checkpoints/pi0_base",
+  "suite": "libero_90",
+  "task_ids": [
+    13
+  ],
+  "dry_run": true
+}
